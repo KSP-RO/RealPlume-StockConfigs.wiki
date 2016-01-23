@@ -1,0 +1,59 @@
+**Continuation Changes:**
+
+**v0.9.0**
+- Updated to KSP 1.0.5
+- Added KSO support
+- Updated compatibility.cfg
+
+***
+
+**Pre-Continuation:**
+
+DerpyFirework added or updated support for the following mods:
+Pheonix Industries - Boosters CTN
+SpaceY Expanded
+Tareobee
+Taurus HCV
+TantaresLV
+
+nanuschao added support for:
+Space Shuttle Program Mod
+Randazzo added support for:
+Custom Clusters
+Some minor tweaks to plume appearance.
+CryoEngines is now supported
+RLA Stockalike is now supported
+Change atmospheric scaling based on solar system.
+Adjusted placement of effects for non-VSR stock engines
+Added support for BTSM
+
+NHawks17 edition!
+Fixed Turbojet emissives
+Added support for KSPX
+Added support for new solids in SpaceY
+Fixed NonVSR mainsail plume placement
+Updated hydrogen ntr nerva plume placement to match new particles.
+Added plume to stock LES.
+Improved plume placement and sizing on several packs
+
+Added support for the following:
+SXT
+Tantares
+AIES
+Some plume improvements
+
+Added support for:
+Tundra Exploration SpaceX Stockalike
+Modular Rocket System
+Completed SpaceY Lifters
+Procedural Parts SRB
+Atomic Age Nuclear Rockets
+
+Initial release, supported mod packs:
+AB Launchers
+FASA
+KW Rocketry
+SpaceY Lifters
+Squad
+Tantares LV
+Ven's Stock Revamp
