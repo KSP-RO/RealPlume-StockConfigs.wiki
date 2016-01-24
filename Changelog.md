@@ -1,5 +1,8 @@
 **Continuation Changes:**
 
+**v0.9.1**
+- Updated configurations to Ven's Stock Revamp 1.9.1
+
 **v0.9.0**
 - Updated to KSP 1.0.5
 - Added KSO support
