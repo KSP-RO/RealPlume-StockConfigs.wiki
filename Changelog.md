@@ -1,5 +1,8 @@
 **Continuation Changes:**
 
+**v0.9.2**
+- Updated 105-7P engine plume to come out from proper place
+
 **v0.9.1**
 - Updated configurations to Ven's Stock Revamp 1.9.1
 
