@@ -1,4 +1,9 @@
 **Continuation Changes:**
+**v0.9.3**
+- Added dependencies to download
+
+**_All dependencies are included with their own license and are separate from the development of RealPlume-Stock_**
+
 
 **v0.9.2**
 - Updated 105-7P engine plume to come out from proper place
