@@ -1,5 +1,10 @@
 **Continuation Changes:**
 
+**v0.9.4**
+
+- Added support for NecroBones Real Scale Boosters mod
+- Fixed the stock "Hammer" SRB plume location
+
 **v0.9.3**
 - Added dependencies to download
 
