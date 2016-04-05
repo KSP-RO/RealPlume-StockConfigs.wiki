@@ -1,5 +1,8 @@
 **Continuation Changes:**
 
+**v0.10.0**
+- 1.1 Compatibility **EXPECT BUGS**
+
 **v0.9.4**
 
 - Added support for NecroBones Real Scale Boosters mod
