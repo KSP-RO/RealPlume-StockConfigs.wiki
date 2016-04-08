@@ -1,5 +1,9 @@
 **Continuation Changes:**
 
+**v0.10.1**
+- Updated RealPlume files to latest
+- Updated configs
+
 **v0.10.0**
 - 1.1 Compatibility **EXPECT BUGS**
 
