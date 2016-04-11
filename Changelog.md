@@ -1,5 +1,13 @@
 **Continuation Changes:**
 
+**v0.10.3**
+- Updated more config files
+- Added support for Home Grown Rockets
+
+**v.0.10.2**
+- Updated SmokeScreen
+- Updated a ton of mod configs
+
 **v0.10.1**
 - Updated RealPlume files to latest
 - Updated configs
