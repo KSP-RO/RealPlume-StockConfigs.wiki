@@ -1,5 +1,8 @@
 **Continuation Changes:**
 
+**v0.10.4**
+- Fixed issue with HGR config file
+
 **v0.10.3**
 - Updated more config files
 - Added support for Home Grown Rockets
