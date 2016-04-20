@@ -1,5 +1,11 @@
 **Continuation Changes:**
 
+**v0.10.5**
+- Jool DIRECT support
+- Eve Optimized Engines support
+- Module Manager update
+- Smoke Screen update
+
 **v0.10.4**
 - Fixed issue with HGR config file
 
