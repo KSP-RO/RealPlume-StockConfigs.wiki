@@ -1,5 +1,8 @@
 **Continuation Changes:**
 
+**v0.10.6**
+- KSP-AVC support added
+
 **v0.10.5**
 - Jool DIRECT support
 - Eve Optimized Engines support
