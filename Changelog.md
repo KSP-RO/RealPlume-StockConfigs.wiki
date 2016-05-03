@@ -1,5 +1,14 @@
 **Continuation Changes:**
 
+**v0.10.7**
+- Updated Module Manager to latest version
+- Updated configs for TantaresLV
+- Updated configs for Tantares
+- Updated configs for Squad
+- Updated configs for Tundra Exploration
+- Updated configs for HGR
+- Added SDHI support
+
 **v0.10.6**
 - KSP-AVC support added
 
