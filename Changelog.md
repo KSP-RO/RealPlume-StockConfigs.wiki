@@ -1,5 +1,11 @@
 **Continuation Changes:**
 
+**v0.10.8**
+- Updated Module Manager to latest version
+- Added support for Antares & Cygnus - Joint Project
+- Added support for Space Launch System
+- Added support for VX Series II Engine Pack
+
 **v0.10.7**
 - Updated Module Manager to latest version
 - Updated configs for TantaresLV
