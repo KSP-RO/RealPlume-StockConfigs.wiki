@@ -1,5 +1,8 @@
 **Continuation Changes:**
 
+**v0.10.9**
+- Added .version file
+
 **v0.10.8**
 - Updated Module Manager to latest version
 - Added support for Antares & Cygnus - Joint Project
