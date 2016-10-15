@@ -1,5 +1,10 @@
 **Continuation Changes:**
 
+**v0.11.0**
+- Updated SmokeScreen for KSP 1.2
+- Updated Module Manager for KSP 1.2
+- Updated Stock configs for KSP 1.2
+
 **v0.10.9**
 - Added .version file
 
