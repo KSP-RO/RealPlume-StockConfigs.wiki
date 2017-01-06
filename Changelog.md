@@ -5,6 +5,7 @@
 - Added support for New TantaresLV
 - Fixed varying thrust issue (I think?)
 - Fixed SXT engines showing constant plume effects
+- Fixed typo in KWRocketry config
 - Updated SmokeScreen to v2.7.0
 - Updated Module Manager to v2.7.5
 - Updated .version file to v0.11.2 
