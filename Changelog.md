@@ -1,5 +1,14 @@
 **Continuation Changes:**
 
+**v0.11.2**
+- Updated plumes to Shuriken particle system
+- Added support for New TantaresLV
+- Fixed varying thrust issue (I think?)
+- Fixed SXT engines showing constant plume effects
+- Updated SmokeScreen to v2.7.0
+- Updated Module Manager to v2.7.5
+- Updated .version file to v0.11.2 
+
 **v0.11.1**
 - Updated SmokeScreen
 - Updated Module Manager
