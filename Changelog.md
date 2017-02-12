@@ -1,4 +1,13 @@
-**Continuation Changes:**
+##Continuation Changes:
+
+**v0.11.4:**
+- Updated SmokeScreen to v2.7.2
+- Updated Phoenix Booster configs
+- Updated NewTantaresLV configs
+- Added NewTantares configs
+
+**v0.11.3:**
+- Updated SmokeScreen to v2.7.1
 
 **v0.11.2**
 - Updated plumes to Shuriken particle system
@@ -88,7 +97,7 @@
 
 ***
 
-**Pre-Continuation:**
+##Pre-Continuation:
 
 DerpyFirework added or updated support for the following mods:
 Pheonix Industries - Boosters CTN
