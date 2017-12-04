@@ -1,5 +1,17 @@
 ##Continuation Changes:
 
+**v1.0.1**
+- Includes fix for multiple MM passes
+- Updated Module Manager to v3.0.0
+
+**v1.0.0**
+- Complete overhaul and cleanup of all included configs
+- New way of formatting configs introduced
+- Added support for new RealPlume Cryogenic plume effects
+- Updated RealPlume to v11.0.0
+- Updated SmokeScreen to v2.7.5
+- Updated Module Manager to v2.8.1
+
 **v0.11.4:**
 - Updated SmokeScreen to v2.7.2
 - Updated Phoenix Booster configs
