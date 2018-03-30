@@ -1,5 +1,11 @@
 ##Continuation Changes:
 
+**v1.2.0**
+- Updated Module Manager to v3.0.6
+- Updated SmokeScreen to v2.8.0.0
+- Added engine configs
+- Fixed configs missing various syntax
+
 **v1.1.0**
 - TweakScale support added
 - Updated Module Manager to v3.0.1
