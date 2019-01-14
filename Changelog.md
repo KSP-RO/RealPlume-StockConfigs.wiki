@@ -1,4 +1,10 @@
-##Continuation Changes:
+## Continuation Changes:
+
+**v1.3.1**
+- Updated Module Manager to v3.1.3
+- Updated Making History configs
+- Updated Sounding Rockets config
+- Updated .version file
 
 **v1.3.0**
 - Updated Module Manager to v3.1.1
