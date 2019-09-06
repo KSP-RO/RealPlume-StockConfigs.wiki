@@ -6,12 +6,12 @@
 - Updated .version file
 - Added ReStock configs
 - Added ReStock plus configs
+- Updated Squad v2 engines 
 - Updated Squad and Squad expansion configs to not clash with ReStock
 - Added Explodium Breathing Engines configs
 - Added FTmN Atomic Rockets configs
 - Updated Vens Stock Revamp 
 - Updated Missing History 
-- Updated squad v2 engines 
 - Update reDIRECT 
 - Update Knes 
 
