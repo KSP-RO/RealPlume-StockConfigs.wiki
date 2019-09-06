@@ -1,5 +1,21 @@
 ## Continuation Changes:
 
+**v1.4.0**
+- Updated Module Manager to v4.0.3
+- Updated RealPlume to v11.3.0
+- Updated .version file
+- Added ReStock configs
+- Added ReStock plus configs
+- Updated Squad and Squad expansion configs to not clash with ReStock
+- Added Explodium Breathing Engines configs
+- Added FTmN Atomic Rockets configs
+- Updated Vens Stock Revamp 
+- Updated Missing History 
+- Updated squad engines 
+- Update reDIRECT 
+- Update Knes 
+
+
 **v1.3.1**
 - Updated Module Manager to v3.1.3
 - Updated Making History configs
