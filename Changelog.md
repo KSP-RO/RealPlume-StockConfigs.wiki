@@ -1,13 +1,16 @@
 ## Continuation Changes:
 
-**v1.4.0**
+**v2.0.0**
 - Updated Module Manager to v4.0.3
-- Updated RealPlume to v11.3.0
+- Updated RealPlume to v12.0.0
 - Updated .version file
+
+Major updates making use of newly added plume prefabs to RealPlume v12.0.0
 - Added ReStock configs
 - Added ReStock plus configs
-- Updated Squad v2 engines 
 - Updated Squad and Squad expansion configs to not clash with ReStock
+
+- Updated Squad v2 engines 
 - Added Explodium Breathing Engines configs
 - Added FTmN Atomic Rockets configs
 - Updated Vens Stock Revamp 
