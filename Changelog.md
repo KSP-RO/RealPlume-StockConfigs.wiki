@@ -1,6 +1,6 @@
 ## Continuation Changes:
 
-**v2.0.0**
+**v1.4.0**
 - Updated Module Manager to v4.0.3
 - Updated RealPlume to v12.0.0
 - Updated .version file
