@@ -11,7 +11,7 @@
 - Added FTmN Atomic Rockets configs
 - Updated Vens Stock Revamp 
 - Updated Missing History 
-- Updated squad engines 
+- Updated squad v2 engines 
 - Update reDIRECT 
 - Update Knes 
 
