@@ -1,6 +1,22 @@
 ## Continuation Changes:
 
 **v1.4.0**
+- Updated RealPlume to v12.1.0
+- Updated .version file
+- Complete Knes configs. Add new plumes to existing engines and complete missing ones
+- New Nuclear plumes for Kerbal Atomics (except for Aerospikes)
+- New Nuclear Plumes for Atomic Age engines (as used in Space Tux Industries and Missing History)
+- New plumes for ReDirect liquid engines.
+- New exotic plumes for Near Future Propulsion.
+- Add missing configs to Space Y (Rocket Witch)
+- Add missing configs to Fuel Tanks Plus (Rocket Witch)
+- Add missing configs to Modular Rocket Systems (Rocket Witch)
+- Fine tune some ReStock plumes.
+- Disable patches for in development ReStock engines until they are released.
+- Fix SXT MEM lander config.
+
+
+**v1.4.0**
 - Updated Module Manager to v4.0.3
 - Updated RealPlume to v12.0.0
 - Updated .version file
