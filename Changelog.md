@@ -1,5 +1,11 @@
 ## Continuation Changes:
 
+**v1.5.1**
+- Updated .version file
+- Special handling for Kerbal Atomics multimode patch for the stock and ReStock NERV
+- remove NEEDS:!ReStock from MH engines
+- Fix MM patching for plumes modified at FOR:zzRealPlume (affected some aerospike engines in stock and RLA stockalike)
+
 **v1.5.0**
 - Updated RealPlume to v12.1.0
 - Updated .version file
