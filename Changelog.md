@@ -1,4 +1,7 @@
 ## Continuation Changes:
+**v1.6.0**
+- Updated .version file
+- Added support for Tantares
 
 **v1.5.1**
 - Updated .version file
