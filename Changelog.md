@@ -10,6 +10,7 @@ new additions
 Updates
 - Update .version file
 - Update bundled RealPlume to v13.0.0
+- Update bundled Module Manager to v4.1.0
 - revamp NFLV plumes
 - Redo all existing Tantares LV configs with new plumes, add missing engines
 
