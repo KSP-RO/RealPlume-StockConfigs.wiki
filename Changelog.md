@@ -1,4 +1,23 @@
 ## Continuation Changes:
+
+**v2.0.0**
+new additions
+- Support for Fuji
+- Support for Tantares
+- Support for KSP 1.8 SRBs
+- Support for SSR Microsat and launcher vehicle
+
+Updates
+- Update .version file
+- Update bundled RealPlume to v13.0.0
+- revamp NFLV plumes
+- Redo all existing Tantares LV configs with new plumes, add missing engines
+
+Fixes
+- Fix Knes viking SM
+- Fix ReDirect AJ10
+
+
 **v1.6.0**
 - Updated .version file
 - Added support for Tantares
