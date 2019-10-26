@@ -1,6 +1,7 @@
 ## Continuation Changes:
 
-**v2.0.1**
+# v2.0.1
+
 Updates
 - Update .version file
 - Separate zips for KSP 1.8 and pre 1.8 (RealPlume and RealPlume stock are backwards compatible but bundled dependencies are not).
@@ -9,7 +10,7 @@ Updates
 Fixes
 - set plumes using cryogenic_upperBlue_CE to default emission mult
 
-**v2.0.0**
+# v2.0.0
 new additions
 - Update for KSP 1.8.x
 - Support for Fuji
@@ -30,17 +31,17 @@ Fixes
 - Fix ReDirect AJ10
 
 
-**v1.6.0**
+# v1.6.0
 - Updated .version file
 - Added support for Tantares
 
-**v1.5.1**
+# v1.5.1
 - Updated .version file
 - Special handling for Kerbal Atomics multimode patch for the stock and ReStock NERV
 - remove NEEDS:!ReStock from MH engines
 - Fix MM patching for plumes modified at FOR:zzRealPlume (affected some aerospike engines in stock and RLA stockalike)
 
-**v1.5.0**
+# v1.5.0
 - Updated RealPlume to v12.1.0
 - Updated .version file
 - Complete Knes configs. Add new plumes to existing engines and complete missing ones
@@ -56,7 +57,7 @@ Fixes
 - Fix SXT MEM lander config.
 
 
-**v1.4.0**
+# v1.4.0
 - Updated Module Manager to v4.0.3
 - Updated RealPlume to v12.0.0
 - Updated .version file
@@ -71,36 +72,36 @@ Fixes
 - Update Knes 
 
 
-**v1.3.1**
+# v1.3.1
 - Updated Module Manager to v3.1.3
 - Updated Making History configs
 - Updated Sounding Rockets config
 - Updated .version file
 
-**v1.3.0**
+# v1.3.0
 - Updated Module Manager to v3.1.1
 - Updated Squad configs 
 - Updated Making History configs
 - Updated Ven's Stock Revamp configs
 - Re-added .version file
 
-**v1.2.0**
+# v1.2.0
 - Updated Module Manager to v3.0.6
 - Updated SmokeScreen to v2.8.0.0
 - Added engine configs
 - Fixed configs missing various syntax
 
-**v1.1.0**
+# v1.1.0
 - TweakScale support added
 - Updated Module Manager to v3.0.1
 - Updated SmokeScreen to v2.7.6.1
 - Added engine configs
 
-**v1.0.1**
+# v1.0.1
 - Includes fix for multiple MM passes
 - Updated Module Manager to v3.0.0
 
-**v1.0.0**
+# v1.0.0
 - Complete overhaul and cleanup of all included configs
 - New way of formatting configs introduced
 - Added support for new RealPlume Cryogenic plume effects
