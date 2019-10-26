@@ -1,5 +1,14 @@
 ## Continuation Changes:
 
+**v2.0.1**
+Updates
+- Update .version file
+- Separate zips for KSP 1.8 and pre 1.8 (RealPlume and RealPlume stock are backwards compatible but bundled dependencies are not).
+- Update bundled RealPlume to v13.0.1
+
+Fixes
+- set plumes using cryogenic_upperBlue_CE to default emission mult
+
 **v2.0.0**
 new additions
 - Update for KSP 1.8.x
