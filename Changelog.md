@@ -1,5 +1,20 @@
 ## Continuation Changes:
 
+# v3.0.0
+New
+- Support for new ReStock Making Engines and new ReStock+ engines
+
+Updates
+- Update .version file
+- Update bundled RealPlume to v13.1.0
+- Revamp ReStock kerolox plumes with new ones added in RealPlume v13.1.0
+- Revamp Tantares LV kerolox plumes with new ones added in RealPlume v13.1.0
+- New plume for ReStock Rhino
+
+Fixes
+- Update ReStock patches to handle new MM patch order in ReStock
+- ReStock NERV plume tweak
+
 # v2.0.1
 
 Updates
