@@ -1,5 +1,11 @@
 ## Continuation Changes:
 
+# v3.0.1
+Fixes
+- Fix SRB configs for ReStock 1.0
+- Fix Missing History conflict with ReStock
+- Clean up ReStock patches
+
 # v3.0.0
 New
 - Support for new ReStock Making Engines and new ReStock+ engines
